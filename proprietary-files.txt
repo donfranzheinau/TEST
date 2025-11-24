@@ -1,0 +1,136 @@
+# Audio
+vendor/lib/hw/audio.primary.default.so
+vendor/lib/libaudioroute.so
+vendor/lib/libtinyalsa.so
+vendor/lib64/hw/audio.primary.default.so
+vendor/lib64/libaudioroute.so
+vendor/lib64/libtinyalsa.so
+
+# Bluetooth
+vendor/bin/hw/android.hardware.bluetooth@1.0-service-qti
+vendor/etc/init/android.hardware.bluetooth@1.0-service-qti.rc
+vendor/lib64/hw/android.hardware.bluetooth@1.0-impl-qti.so
+vendor/lib64/libbluetooth_qti.so
+
+# Boot control
+vendor/lib/hw/bootctrl.default.so
+vendor/lib64/hw/bootctrl.default.so
+vendor/lib64/hw/android.hardware.boot@1.1-impl-qti.so
+
+# Camera
+vendor/lib/hw/camera.default.so
+vendor/lib/libcamera_client.so
+vendor/lib/libcamera_metadata.so
+vendor/lib64/hw/camera.default.so
+vendor/lib64/libcamera_client.so
+vendor/lib64/libcamera_metadata.so
+
+# Display
+vendor/lib/hw/gralloc.default.so
+vendor/lib/hw/hwcomposer.default.so
+vendor/lib/libqdMetaData.so
+vendor/lib64/hw/gralloc.default.so
+vendor/lib64/hw/hwcomposer.default.so
+vendor/lib64/libqdMetaData.so
+
+# DRM
+vendor/bin/hw/android.hardware.drm@1.3-service.clearkey
+vendor/etc/init/android.hardware.drm@1.3-service.clearkey.rc
+vendor/lib/liboemcrypto.so
+vendor/lib64/liboemcrypto.so
+
+# Fingerprint
+vendor/lib64/hw/fingerprint.default.so
+vendor/lib64/libfp_client.so
+
+# Gatekeeper
+vendor/lib/hw/gatekeeper.default.so
+vendor/lib64/hw/gatekeeper.default.so
+
+# GPS
+vendor/bin/hw/android.hardware.gnss@2.1-service-qti
+vendor/etc/init/android.hardware.gnss@2.1-service-qti.rc
+vendor/lib64/hw/android.hardware.gnss@2.1-impl-qti.so
+vendor/lib64/libgps.utils.so
+vendor/lib64/liblocation_api.so
+
+# Graphics
+vendor/lib/egl/eglSubDriverAndroid.so
+vendor/lib/egl/libEGL_adreno.so
+vendor/lib/egl/libGLESv1_CM_adreno.so
+vendor/lib/egl/libGLESv2_adreno.so
+vendor/lib/libOpenCL.so
+vendor/lib/libllvm-glnext.so
+vendor/lib/libllvm-qcom.so
+vendor/lib64/egl/eglSubDriverAndroid.so
+vendor/lib64/egl/libEGL_adreno.so
+vendor/lib64/egl/libGLESv1_CM_adreno.so
+vendor/lib64/egl/libGLESv2_adreno.so
+vendor/lib64/libOpenCL.so
+vendor/lib64/libllvm-glnext.so
+vendor/lib64/libllvm-qcom.so
+
+# Health
+vendor/lib64/hw/android.hardware.health@2.1-impl-qti.so
+
+# Keymaster
+vendor/lib/hw/android.hardware.keymaster@4.1-impl-qti.so
+vendor/lib64/hw/android.hardware.keymaster@4.1-impl-qti.so
+
+# Media
+vendor/lib/libmm-omxcore.so
+vendor/lib/libOmxCore.so
+vendor/lib64/libmm-omxcore.so
+vendor/lib64/libOmxCore.so
+
+# Neural Networks
+vendor/lib64/libhexagon_nn_stub.so
+
+# NFC
+vendor/lib/libpn553_fw.so
+vendor/lib64/libpn553_fw.so
+
+# Perf
+vendor/bin/hw/vendor.qti.hardware.perf@2.2-service
+vendor/etc/init/vendor.qti.hardware.perf@2.2-service.rc
+vendor/lib/libqti-perfd-client.so
+vendor/lib64/libqti-perfd-client.so
+
+# Power
+vendor/bin/hw/android.hardware.power-service-qti
+vendor/etc/init/android.hardware.power-service-qti.rc
+
+# RIL
+vendor/bin/hw/rild
+vendor/bin/qti-ril-daemon
+vendor/lib64/libril-qc-hal-qmi.so
+vendor/lib64/libril-qc-qmi-1.so
+vendor/lib64/libril-qti-hal-qmi.so
+vendor/lib64/librilutils.so
+vendor/lib64/libsec-ril.so
+
+# Sensors
+vendor/bin/hw/android.hardware.sensors@2.0-service.multihal
+vendor/etc/init/android.hardware.sensors@2.0-service.multihal.rc
+vendor/lib/hw/android.hardware.sensors@2.0-impl.so
+vendor/lib64/hw/android.hardware.sensors@2.0-impl.so
+vendor/lib64/libsensorndkbridge.so
+
+# Thermal
+vendor/bin/hw/android.hardware.thermal@2.0-service.qti
+vendor/etc/init/android.hardware.thermal@2.0-service.qti.rc
+vendor/lib64/hw/android.hardware.thermal@2.0-impl.so
+
+# USB
+vendor/bin/hw/android.hardware.usb@1.2-service-qti
+vendor/etc/init/android.hardware.usb@1.2-service-qti.rc
+
+# Vibrator
+vendor/lib/hw/vibrator.default.so
+vendor/lib64/hw/vibrator.default.so
+
+# WiFi
+vendor/bin/hw/android.hardware.wifi@1.0-service
+vendor/etc/init/android.hardware.wifi@1.0-service.rc
+vendor/lib64/libwifi-hal.so
+vendor/lib64/libwifi-hal-qcom.so

@@ -1,0 +1,35 @@
+#HASHTAG!/sbin/sh
+# OTA Updater Script for A/B devices
+#
+# This is a minimal updater-script for A/B (seamless) updates.
+# A/B updates don't use traditional updater-scripts; instead,
+# they use the update_engine for applying payload.bin
+#
+# However, this file may still be used for validation and
+# pre/post-install checks.
+
+getprop("ro.product.device") == "device" || abort("E3004: This package is for \"device\" devices; this is a \"" + getprop("ro.product.device") + "\".");
+
+ui_print("========================================");
+ui_print("           OTA Update Package          ");
+ui_print("========================================");
+ui_print("Device: Vendor Device");
+ui_print("Build: RQ3A.211001.001");
+ui_print("========================================");
+
+# Device and model assertions
+assert(getprop("ro.product.device") == "device" || getprop("ro.build.product") == "device" || abort("E3004: This package is for device " + "device" + " devices; this is a " + getprop("ro.product.device") + "."));
+assert(getprop("ro.product.model") == "Device" || abort("E3005: This package is for model " + "Device" + "; this is a " + getprop("ro.product.model") + "."));
+
+ui_print("Verifying current system...");
+
+# Verify bootloader version (if applicable)
+# assert(getprop("ro.bootloader") >= "BOOTLOADER_VERSION" || abort("E3006: Bootloader version must be at least BOOTLOADER_VERSION"));
+
+ui_print("Installing update...");
+
+# A/B updates are handled by update_engine
+# The actual payload will be streamed by the update_engine
+
+ui_print("Update complete!");
+ui_print("System will reboot to updated slot");

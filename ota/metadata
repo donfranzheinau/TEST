@@ -1,0 +1,11 @@
+ota-type=AB
+ota-required-cache=0
+ota-property-files=payload_metadata.bin:1234:5678,payload_properties.txt:9012:3456
+post-build=Vendor/device/device:11/RQ3A.211001.001/7641976:user/release-keys
+post-build-incremental=7641976
+post-sdk-level=30
+post-security-patch-level=2021-10-01
+post-timestamp=1633046400
+pre-build=Vendor/device/device:11/RQ3A.211001.001/7641976:user/release-keys
+pre-build-incremental=7641976
+pre-device=device
