@@ -1,0 +1,13 @@
+# Performance HAL
+type hal_perf_default, domain;
+hal_server_domain(hal_perf_default, hal_perf)
+
+type hal_perf_default_exec, exec_type, vendor_file_type, file_type;
+init_daemon_domain(hal_perf_default)
+
+type hal_perf_hwservice, hwservice_manager_type;
+
+allow hal_perf_default self:capability { net_admin sys_admin };
+allow hal_perf_default sysfs:file rw_file_perms;
+
+r_dir_file(hal_perf_default, sysfs_type)

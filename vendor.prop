@@ -1,0 +1,65 @@
+# Vendor Properties
+
+# Audio
+ro.vendor.audio.sdk.fluencetype=fluence
+persist.vendor.audio.fluence.voicecall=true
+persist.vendor.audio.fluence.voicerec=false
+persist.vendor.audio.fluence.speaker=true
+
+# Bluetooth
+persist.vendor.qcom.bluetooth.soc=cherokee
+vendor.qcom.bluetooth.soc=cherokee
+
+# Camera
+persist.vendor.camera.physical.num=4
+vendor.camera.lowpower.record.enable=1
+
+# Charger
+ro.charger.enable_suspend=true
+
+# Crypto
+ro.crypto.volume.filenames_mode=aes-256-cts
+
+# Display
+vendor.display.comp_mask=0
+vendor.display.disable_excl_rect=0
+vendor.display.disable_excl_rect_partial_fb=1
+vendor.display.enable_default_color_mode=1
+
+# DRM
+drm.service.enabled=true
+
+# FRP
+ro.frp.pst=/dev/block/bootdevice/by-name/frp
+
+# Graphics
+ro.vendor.graphics.vulkan.layers=VK_LAYER_KHRONOS_validation
+
+# Media
+debug.stagefright.omx_default_rank=0
+debug.stagefright.ccodec=1
+
+# Perf
+ro.vendor.qti.sys.fw.bservice_enable=true
+
+# Radio
+persist.vendor.radio.enableadvancedscan=true
+ro.vendor.use_data_netmgrd=true
+
+# Sensors
+ro.vendor.sensors.mot_ltv=true
+ro.vendor.sensors.glance_approach=false
+
+# Shutdown
+ro.vendor.shutdown.waittime=500
+
+# SoC
+ro.soc.manufacturer=Qualcomm
+ro.soc.model=SM8250
+
+# USB
+vendor.usb.diag.func.name=diag
+vendor.usb.use_ffs_mtp=1
+
+# WiFi
+ro.vendor.wifi.sap.interface=wlan0
