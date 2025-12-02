@@ -1,0 +1,45 @@
+# Audio
+ro.vendor.audio.sdk.fluencetype=fluence
+
+# Bluetooth
+persist.vendor.qcom.bluetooth.soc=cherokee
+
+# Camera
+camera.disable_zsl_mode=true
+
+# Charger
+ro.charger.enable_suspend=true
+
+# Crypto
+ro.crypto.volume.filenames_mode=aes-256-cts
+
+# Display
+ro.vendor.display.sensortype=2
+
+# DPM
+persist.vendor.dpm.feature=11
+
+# FRP
+ro.frp.pst=/dev/block/bootdevice/by-name/frp
+
+# Media
+media.settings.xml=/vendor/etc/media_profiles_vendor.xml
+media.stagefright.thumbnail.prefer_hw_codecs=true
+ro.media.recorder-max-base-layer-fps=60
+
+# Perf
+ro.vendor.extension_library=libqti-perfd-client.so
+
+# Radio
+persist.vendor.radio.atfwd.start=true
+persist.vendor.radio.flexmap_type=none
+
+# Sensors
+persist.vendor.sensors.enable.mag_filter=true
+
+# USB
+vendor.usb.diag.func.name=diag
+vendor.usb.use_ffs_mtp=1
+
+# WiFi
+wifi.aware.interface=wifi-aware0
