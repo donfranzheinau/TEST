@@ -1,0 +1,31 @@
+# Built files
+*.o
+*.a
+*.so
+*.ko
+*.pyc
+*.class
+*.jar
+*.apk
+
+# Build directories
+out/
+.repo/
+.git/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# Proprietary files
+proprietary/*
+!proprietary/.gitkeep
